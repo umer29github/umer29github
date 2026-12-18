@@ -4,7 +4,7 @@
 <!-- Change 'text' and colors in the URL to customise. -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:e94560&height=200&section=header&text=Umer%20Hussain&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=Full-Stack%20%26%20AI%20Engineer&descSize=18&descAlignY=60" />
+  <img src="https://raw.githubusercontent.com/umer29github/umer29github/main/assets/banner.png" width="100%" />
 </p>
 
 <!-- ============ TYPING ANIMATION ============ -->
