@@ -112,18 +112,18 @@
 ## Featured Projects
 
 <p align="center">
+  <a href="https://github.com/umer29github/UBIT-LMS">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=umer29github&repo=UBIT-LMS&theme=tokyonight&hide_border=true" />
+  </a>
   <a href="https://github.com/umer29github/all-my-cart">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=umer29github&repo=all-my-cart&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/umer29github/sdr-agent">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=umer29github&repo=sdr-agent&theme=tokyonight&hide_border=true" />
   </a>
 </p>
 
 | Project | Stack | What it does |
 |---|---|---|
+| **UBIT-LMS** | Django, React | Learning management system built as a final year project, covering course management and student-teacher workflows |
 | **All-My-Cart** | Python, pandas, Flask, React, Vite | Retail analytics dashboard with an ETL pipeline and a REST API serving revenue, order and customer metrics |
-| **Autonomous SDR Agent** | LangGraph, Python, LLMs | Multi-step sales-development agent that researches leads and drafts outreach autonomously |
 | **DocQuery** | FastAPI, PostgreSQL + pgvector | RAG-powered document Q&A API with semantic search over embedded documents |
 
 ---
