@@ -30,7 +30,7 @@
 <img align="right" width="200" src="https://raw.githubusercontent.com/umer29github/umer29github/main/assets/coding.gif" />
 
 - Based in **Karachi, Pakistan**
-- Final-year **Computer Science** student at **UBIT, University of Karachi**
+- **Computer Science** graduate from **UBIT, University of Karachi**
 - Currently building **AI agents** with LangGraph and **full-stack apps** with the MERN stack
 - Open to **Software Engineering / AI Engineering** roles
 - Reach me at **123umerhussain@gmail.com**
@@ -122,7 +122,7 @@
 
 | Project | Stack | What it does |
 |---|---|---|
-| **UBIT-LMS** | Django, React | Learning management system built as a final year project, covering course management and student-teacher workflows |
+| **UBIT-LMS** | Django, React | Final Year Project I (FYP-I) at UBIT: a learning management system covering course management and student-teacher workflows |
 | **All-My-Cart** | Python, pandas, Flask, React, Vite | Retail analytics dashboard with an ETL pipeline and a REST API serving revenue, order and customer metrics |
 | **DocQuery** | FastAPI, PostgreSQL + pgvector | RAG-powered document Q&A API with semantic search over embedded documents |
 
