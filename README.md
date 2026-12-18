@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/umer29github">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=E94560&center=true&vCenter=true&width=600&lines=MERN+Stack+Developer;AI+%2F+LLM+Engineer;Building+with+LangGraph+%26+RAG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=E94560&center=true&vCenter=true&width=600&lines=Software+Engineer+%2F+AI+Engineer;Building+AI+and+Full-stack+Applications" />
   </a>
 </p>
 
