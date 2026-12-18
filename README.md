@@ -4,7 +4,6 @@
 <!-- Change 'text' and colors in the URL to customise. -->
 
 <h1 align="center">Umer Hussain</h1>
-<p align="center"><b>Full-Stack &amp; AI Engineer</b></p>
 
 <!-- ============ TYPING ANIMATION ============ -->
 
