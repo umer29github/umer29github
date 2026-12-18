@@ -3,9 +3,8 @@
 <!-- Auto-generated banner. No image hosting needed. -->
 <!-- Change 'text' and colors in the URL to customise. -->
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/umer29github/umer29github/main/assets/banner.png" width="100%" />
-</p>
+<h1 align="center">Umer Hussain</h1>
+<p align="center"><b>Full-Stack &amp; AI Engineer</b></p>
 
 <!-- ============ TYPING ANIMATION ============ -->
 
