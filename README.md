@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/umer29github">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=E94560&center=true&vCenter=true&width=600&lines=Software+Engineer" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=E94560&center=true&vCenter=true&width=600&lines=Software+Engineer;Building+AI+and+Full-stack+Applications" />
   </a>
 </p>
 
